@@ -1,0 +1,22 @@
+{
+    "model_name": "DentalCNNLite",
+    "classes": [
+        "CALCULUS",
+        "Cavity",
+        "Fillings",
+        "Impacted Tooth",
+        "Implant",
+        "caries",
+        "decay",
+        "infected-teeth"
+    ],
+    "image_size": [
+        128,
+        128
+    ],
+    "threshold": 0.5,
+    "task_type": "multi-label classification",
+    "test_exact_match_accuracy_percent": 33.28,
+    "test_macro_f1": 0.6384,
+    "saved_date": "2026-12-03 13:38:03"
+}

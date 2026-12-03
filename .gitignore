@@ -1,0 +1,25 @@
+# Virtual environments & caches
+.venv/
+ml-torch/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Arsip project lama (retina) — tidak untuk publik
+_arsip_retina/
+
+# File sementara / sampah
+_emergency_train.py
+_emergency_log.txt
+_nbconvert_log.txt
+tall --upgrade pip
+setup_env.tex
+.DS_Store
+._.DS_Store
+
+# Backup & checkpoint training (tidak diperlukan untuk inference)
+klasifikasi_gigi_cnn_final_BACKUP.ipynb
+saved_models/kfold_checkpoint.pt
+
+# Dokumen praktikum (opsional, tidak dibutuhkan pipeline)
+img/
